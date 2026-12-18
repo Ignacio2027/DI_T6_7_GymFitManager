@@ -1,4 +1,4 @@
-# Manual de ayuda de NOMBRE_DE_TU_APP
+# Manual de ayuda de GymFitManager
 
 **Alumno/a:**Ignacio Sedano  
 **Usuario de GitHub:** Ignacio2027  
